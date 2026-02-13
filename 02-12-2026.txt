@@ -1,0 +1,9 @@
+Sam Royer(sroyer2) 02/12/2026
+
+Today I worked on my sections in the Project Proposal, which included the ESP32 connections to a waveform generator chip AD9833; and the connections to an audio reconstruction of a 16 bit encoding of myself speaking using the AD5660. 
+
+For the AD9833 which I found a cheap board module that handles the onboard capacitors and oscillators, and gets rid of much of the tedious work in assembling a component capable of outputting a solid 40kHz wave we will output from one speaker, and use as the carrier wave for an amplitude modulation circuit later down the line. 
+
+For the AD5660, I found specifically the AD5660CRMZ-1, which is big enough to hand solder, and operates well since it has a 2.5V internal reference and the output that ranges from 0 to the 5V supply.
+
+After both of these modules, I have placed a non-inverting amplifier so that we can use an oscilloscope to read the output of these modules. It will also amplify any imperfections in the signal so that we can correctly place filters to smooth the signal.
